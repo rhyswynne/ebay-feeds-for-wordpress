@@ -8,7 +8,7 @@ Donate link:  https://winwar.co.uk/plugins/ebay-feeds-wordpress/#donate
 
 Description:  Formerly eBay Feeds for WordPress. Output RSS to HTML with this simple plugin. Easy to install, set up and customise.
 
-Version:      3.4.4
+Version:      3.4.5
 
 Author:       Rhys Wynne
 
@@ -20,7 +20,7 @@ Stable tag: trunk
 
 Requires at least: 3.0
 
-Tested Up to: 4.0
+Tested Up to: 6.6
 
 Tags: ebay, ebay partner feeds, ebay partner network, rss feeds, affiliate marketing
 
@@ -43,6 +43,10 @@ Why don't you?
 * Follow us on Social Media, such as [Facebook](https://www.facebook.com/winwaruk), [Twitter](https://twitter.com/winwaruk) or [Google+](https://plus.google.com/+WinwarCoUk)
 * [Send us an email](http://winwar.co.uk/contact-us/)! We like hearing from plugin users.
 * Check out our book, [bbPress Complete](http://winwar.co.uk/books/bbpress-complete/)
+
+How can I report security bugs?
+-------------------------------
+You can report security bugs through the Patchstack Vulnerability Disclosure Program. The Patchstack team helps validate, triage and handle any security vulnerabilities. [Report a security vulnerability.](https://patchstack.com/database/vdp/9e5fba50-c38c-417f-9797-ab6623b2234e)
 
 For Support
 -----------

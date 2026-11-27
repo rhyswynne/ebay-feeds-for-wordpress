@@ -3,15 +3,17 @@ Plugin Name:  WP eBay Product Feeds
 Plugin URI:   https://winwar.co.uk/plugins/ebay-feeds-wordpress/?utm_source=header&utm_medium=wordpressorgreadme&utm_campaign=ebayfeedsforwordpress
 Donate link:  https://winwar.co.uk/plugins/ebay-feeds-wordpress/#donate
 Description:  Formerly eBay Feeds for WordPress. Output RSS to HTML with this simple plugin. Easy to install, set up and customise.
-Version:      3.4.4
-Tested Up to: 6.5
+Version:      3.4.10
+Tested Up to: 6.9
 Author:       Rhys Wynne
 Author URI:   https://www.winwar.co.uk/?utm_source=header&utm_medium=wordpressorgreadme&utm_campaign=ebayfeedsforwordpress
 Contributors: rhyswynne
-Stable tag: 3.4.4
+Stable tag: 3.4.10
 Requires at least: 3.0
 Text Domain: ebay-feeds-for-wordpress
 Tags: ebay partner feeds, block, ebay partner network, gutenberg ready, affiliate marketing
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Display feeds of eBay Products from eBay Partner Network on your site.
 
@@ -43,12 +45,36 @@ Why don't you?
 We offer support in two places:-
 
 * Support on the [WordPress.org Support Board](https://wordpress.org/support/plugin/ebay-feeds-for-wordpress)
-* A [priority support forum](http://winwar.co.uk/priority-support/?utm_source=about&utm_medium=support&utm_campaign=ebayfeedsforwordpress), which offers same-day responses.
 
 = Want to help development? =
 * Fix (or submit) an issue on Github.
 
+== Frequently Asked Questions ==
+= Where do I report security bugs found in this plugin? =
+
+Please report security bugs found in the source code of the WP eBay Product Feeds plugin through the [Patchstack Vulnerability Disclosure  Program](https://patchstack.com/database/vdp/9e5fba50-c38c-417f-9797-ab6623b2234e). The Patchstack team will assist you with verification, CVE assignment, and notify the developers of this plugin.
+
 == Changelog ==
+= 3.4.10 =
+* Security Release - Fixed a security bug that caused a  Cross Site Scripting (XSS) vulnerability.
+* Tested up to 6.9
+
+= 3.4.9 =
+* Fixed a security bug that caused a SSRF Vulnerability.
+
+= 3.4.8 =
+* Fixed a display bug that occurs when you have WP_DEBUG switched on.
+* Tested up to 6.8
+
+= 3.4.6 =
+* Tested up to 6.6
+
+= 3.4.5 =
+* Tested up to 6.6
+
+= 3.4.4 =
+* Tested up to 6.6
+
 = 3.4.3 =
 * Tested up to 6.4
 
